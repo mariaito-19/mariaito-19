@@ -11,6 +11,12 @@
 
 </div>
 
+<div align="center">
+
+[Sobre mim](#-sobre-mim) · [Tecnologias](#-tecnologias) · [Projetos](#-projetos-em-destaque) · [Formação](#-formação--idiomas)
+
+</div>
+
 ## ✦ Sobre mim
 
 Estudante de Análise e Desenvolvimento de Sistemas no COTUCA. Transformo o que aprendo em projetos práticos, com interesse em desenvolvimento web, bancos de dados e qualidade de software. Busco minha primeira oportunidade profissional em tecnologia.
@@ -53,12 +59,12 @@ Estudante de Análise e Desenvolvimento de Sistemas no COTUCA. Transformo o que 
 <p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme"><img src="assets/link.svg" width="16" height="16" alt="Abrir README"></a> <strong>02 · Mahjong da Mão</strong></p>
 <p>Jogo de pareamento de peças desenvolvido com Thiago, Kalel e Jonas.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-<p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme">Ver projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme">Ver projeto →</a> · <a href="https://mariaito-19.github.io/jogo-pareamento-pecas/">Jogar agora ↗</a></p>
 </td><td width="50%" valign="top">
 <p><a href="https://github.com/mariaito-19/quadro-kanban-js#readme"><img src="assets/link.svg" width="16" height="16" alt="Abrir README"></a> <strong>03 · Quadro Kanban</strong></p>
 <p>Organização de tarefas e movimentação entre colunas.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-<p><a href="https://github.com/mariaito-19/quadro-kanban-js#readme">Ver projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/quadro-kanban-js#readme">Ver projeto →</a> · <a href="https://mariaito-19.github.io/quadro-kanban-js/">Testar aplicação ↗</a></p>
 </td></tr>
 <tr><td valign="top">
 <p><a href="https://github.com/mariaito-19/jogo-desvia-inimigos-pygame#readme"><img src="assets/link.svg" width="16" height="16" alt="Abrir README"></a> <strong>04 · Desvie dos Inimigos</strong></p>
