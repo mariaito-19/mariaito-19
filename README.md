@@ -43,33 +43,33 @@ Estudante de Análise e Desenvolvimento de Sistemas no COTUCA. Transformo o que 
 
 <table width="100%">
 <tr><td colspan="2">
-<h3>01 · ProjetoPP</h3>
+<p><strong><a href="https://github.com/mariaito-19/ProjetoPP#readme">01 · ProjetoPP</a></strong></p>
 <b>Sistema de reserva de salas e laboratórios</b>
 <p>Aplicação acadêmica full-stack para gerenciamento de espaços. Em desenvolvimento.</p>
 <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>SQL Server</code>
-<p><a href="https://github.com/mariaito-19/ProjetoPP">Explorar projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/ProjetoPP#readme">Explorar projeto →</a></p>
 </td></tr>
 <tr><td width="50%" valign="top">
-<h3>02 · Mahjong da Mão</h3>
+<p><strong><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme">02 · Mahjong da Mão</a></strong></p>
 <p>Jogo de pareamento de peças desenvolvido em dupla.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-<p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas">Ver projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme">Ver projeto →</a></p>
 </td><td width="50%" valign="top">
-<h3>03 · Quadro Kanban</h3>
+<p><strong><a href="https://github.com/mariaito-19/quadro-kanban-js#readme">03 · Quadro Kanban</a></strong></p>
 <p>Organização de tarefas e movimentação entre colunas.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-<p><a href="https://github.com/mariaito-19/quadro-kanban-js">Ver projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/quadro-kanban-js#readme">Ver projeto →</a></p>
 </td></tr>
 <tr><td valign="top">
-<h3>04 · Desvie dos Inimigos</h3>
+<p><strong><a href="https://github.com/mariaito-19/jogo-desvia-inimigos-pygame#readme">04 · Desvie dos Inimigos</a></strong></p>
 <p>Jogo com sprites, teclado e detecção de colisões.</p>
 <code>Python</code> <code>pygame</code>
-<p><a href="https://github.com/mariaito-19/jogo-desvia-inimigos-pygame">Ver projeto →</a></p>
+<p><a href="https://github.com/mariaito-19/jogo-desvia-inimigos-pygame#readme">Ver projeto →</a></p>
 </td><td valign="top">
-<h3>05 · Estudos de Python</h3>
+<p><strong><a href="https://github.com/mariaito-19/exercicios-python#readme">05 · Estudos de Python</a></strong></p>
 <p>Exercícios de lógica, listas e manipulação de strings.</p>
 <code>Python</code>
-<p><a href="https://github.com/mariaito-19/exercicios-python">Ver exercícios →</a></p>
+<p><a href="https://github.com/mariaito-19/exercicios-python#readme">Ver exercícios →</a></p>
 </td></tr>
 </table>
 
