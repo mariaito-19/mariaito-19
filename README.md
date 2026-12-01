@@ -51,7 +51,7 @@ Estudante de Análise e Desenvolvimento de Sistemas no COTUCA. Transformo o que 
 </td></tr>
 <tr><td width="50%" valign="top">
 <p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme"><img src="assets/link.svg" width="16" height="16" alt="Abrir README"></a> <strong>02 · Mahjong da Mão</strong></p>
-<p>Jogo de pareamento de peças desenvolvido em dupla.</p>
+<p>Jogo de pareamento de peças desenvolvido com Thiago, Kalel e Jonas.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
 <p><a href="https://github.com/mariaito-19/jogo-pareamento-pecas#readme">Ver projeto →</a></p>
 </td><td width="50%" valign="top">
